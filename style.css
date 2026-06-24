@@ -1,0 +1,47 @@
+*{
+    font-family:Oswald ;
+}
+.navbar{
+    background-color: #284e3d !important;
+    height: 80px;
+}
+.navbar-brand{
+    color: #fff !important;
+}
+.btn-primary{
+  background-color: #284e3d !important;
+  border-color: #284e3d !important;
+  width: 100%;
+}
+
+
+.swal2-confirm{
+    background-color: #284e3d !important;
+    width: 100% !important;
+}
+.images-list{
+    justify-content: space-around;
+}
+.images-list > img{
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    
+}
+.images-list-selected{
+    border: 3px solid #284e3d;
+}
+.card-body{
+        background-size:cover;
+        background-position:center;
+        background-repeat:no-repeat;
+    
+    background-size: cover;
+}
+
+
+@media only screen and (max-width:500px){
+    .main{
+        padding: 10px 4px !important;
+    }
+}
